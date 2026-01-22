@@ -1,0 +1,9 @@
+# Core Networking
+websockets>=14.0
+
+# UI & Interactive Terminal
+prompt_toolkit>=3.0.0
+
+# Dependencies (Usually installed automatically with prompt_toolkit)
+pygments>=2.0
+wcwidth>=0.1.0
